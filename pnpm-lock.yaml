@@ -14,8 +14,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
       '@anthropic-ai/sdk':
         specifier: ^0.60.0
         version: 0.60.0
@@ -48,8 +48,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
       '@google/genai':
         specifier: ^2.18.0
         version: 2.18.0
@@ -70,8 +70,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
       groq-sdk:
         specifier: ^1.5.0
         version: 1.5.0
@@ -92,8 +92,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
     devDependencies:
       '@langchain/core':
         specifier: ^1.2.9
@@ -114,8 +114,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
     devDependencies:
       '@langchain/core':
         specifier: ^1.2.9
@@ -139,8 +139,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
     devDependencies:
       '@modelcontextprotocol/client':
         specifier: ^2.0.0
@@ -167,8 +167,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
       openai:
         specifier: ^6.0.0
         version: 6.49.0(ws@8.21.3)(zod@4.4.3)
@@ -189,8 +189,8 @@ importers:
         specifier: workspace:*
         version: link:../core
       '@aegisora/sdk':
-        specifier: ^0.1.2
-        version: 0.1.2
+        specifier: ^5.0.0
+        version: 5.0.0
       openai:
         specifier: ^6.0.0
         version: 6.49.0(ws@8.21.3)(zod@4.4.3)
@@ -207,29 +207,29 @@ importers:
 
 packages:
 
-  '@aegisora/audit@0.1.2':
-    resolution: {integrity: sha512-KezTH5jY9M1x697qeTRMnBXxO4DKZnGy+y7111n9hEKf2vJa9fU1PvzrXBZ8bywrKus6Plavbjnm4oFsW/tvYQ==}
+  '@aegisora/audit@5.0.0':
+    resolution: {integrity: sha512-/zNF4jthvWbKjizVyDAwenH0XV/l0V5uU3nwu6+hCacaAa9D9E0CT5gyPu0YlYEKrpcG06VyK0hEToVrNb0DNQ==}
 
-  '@aegisora/core@0.1.2':
-    resolution: {integrity: sha512-y/PbIHVHvnIWHb+QHuH2NSMjVkJmV+MrG73tJh2fCiX3jM7p/iGhXQjU++1ko3Cfjy6qMoPaR6N6qdKrQL3AlQ==}
+  '@aegisora/core@5.0.0':
+    resolution: {integrity: sha512-z2va+WfGHwH6eHRCzGfcNzIGl4FdEN2vX+G1jtfiF8kMah/9We69enfhvgyR/6sx52yanGSbjXeIjvWVornOTA==}
 
-  '@aegisora/observability@0.1.2':
-    resolution: {integrity: sha512-IcHv4nzom8nZoJXCM9n1opLc9FJDVDeQtGUBdYxuh6p/Ya/I/TgrCNOMyiFje51/eMB0KA3ADsq+5OyrgGpEPA==}
+  '@aegisora/observability@5.0.0':
+    resolution: {integrity: sha512-KZBgynB2AswrIVDxDp62ehrVg2dSxCPZw2dNJhhwuEpRL/BAuuYDKH9GLXOc474V12q01UgZcSnNXXooOX7v5w==}
 
-  '@aegisora/plugins@0.1.2':
-    resolution: {integrity: sha512-e6Htl6wAjGpGsua3qM5m1X2RZPo/Opx60Cg+2HCnfWFEArERNDZeA30Zd/bw7vIyK4GCNz7HC5yfRNxmj6G/2g==}
+  '@aegisora/plugins@5.0.0':
+    resolution: {integrity: sha512-O/xT1IvmVo9phBIizwRiE1DeUTUwRFL+U9GQRolq0WyOaKBA/K3OYs2x9PmI/Fc66uj53qDpz55wbd4G0BLDEw==}
 
-  '@aegisora/policy-engine@0.1.2':
-    resolution: {integrity: sha512-7mzsydnSK/7r846lGM0MB110wM+mSDqG28BhSNUAPLp3xbYkV4HVCNT3bbG60i6u85PGiWuZzIgOrkN2bF25Ww==}
+  '@aegisora/policy-engine@5.0.0':
+    resolution: {integrity: sha512-xjzZ9V8Dhr2FEyno9l2cfEl4iX9M6dh3XvvJ642M24oLSIgu5FRh72hWaeA3QgRkkaEHVOH4wQ09M2NlIWPtMw==}
 
-  '@aegisora/runtime@0.1.2':
-    resolution: {integrity: sha512-5w5ClMWnlX7EZ24CwM/NbYuA5I48pk4ABz1JWHu+fsY98KfxkP1/mP2I6grWuvTy6MS9JmVnYO+oR8IgsXrdBA==}
+  '@aegisora/runtime@5.0.0':
+    resolution: {integrity: sha512-l26rISoX/KyQeXFMcG7f3XIk5OapG5uFpz0xMIf3tgO1L+Wp2ERkS6wMt4BzWTmVBg00SycHKhPgs6Ee9p2ZZw==}
 
-  '@aegisora/sdk@0.1.2':
-    resolution: {integrity: sha512-TYerFCXDVA5FZlMlCxXWXj9hJ6gsNfYor0UNKAMSUxlWIvM9IH0k6yzI5LKahhTE5bvJ3crrGlasvAw9ldaOHA==}
+  '@aegisora/sdk@5.0.0':
+    resolution: {integrity: sha512-dEebUdGFn80i7RLJdcTenHt8eHX2l03UCfWWLrZ/AlJ7zQU/1PalyCihEwoaFnHaxwtq0fAomXRdAc1AJOGYuA==}
 
-  '@aegisora/security-engine@0.1.2':
-    resolution: {integrity: sha512-D1urywlhPsAP+Z4mYb8k4gCFcrNTraiJA85lkOaURnyYc+dsGamifR9Yx9KVmN4tX/GMJas2PD0pRNMHF6hU0g==}
+  '@aegisora/security-engine@5.0.0':
+    resolution: {integrity: sha512-pjEk7V0Vt6QNCMOxadh73vVVrltZL9gkedNksM037x5biesYT+nSdjOTC0umpyb0jaFvuucMvgW7TJD88l2Jjw==}
 
   '@anthropic-ai/sdk@0.60.0':
     resolution: {integrity: sha512-9zu/TXaUy8BZhXedDtt1wT3H4LOlpKDO1/ftiFpeR3N1PCr3KJFKkxxlQWWt1NNp08xSwUNJ3JNY8yhl8av6eQ==}
@@ -453,6 +453,14 @@ packages:
     resolution: {integrity: sha512-YhHWdHfpFMQfd0prsEnxKeS3Qz3ytIGmsS0sth4KDjnacIT7hxk6hXHkJ9KysxlkvTM+WZAtQbbcUhdoP4Hvtw==}
     engines: {node: '>=20'}
 
+  '@noble/curves@2.4.0':
+    resolution: {integrity: sha512-P4/62zrgfH33CneE3Dn4WhJVA22YUU0eR51wKIan4NVRvwsA0YnPTwWGpNbpuacSujmSFLvyzpyuR30+fbq2Ew==}
+    engines: {node: '>= 20.19.0'}
+
+  '@noble/hashes@2.4.0':
+    resolution: {integrity: sha512-X5XaVWZIBCT7HHZGm5I7ZQXDwLG+bGXuSrMQAW+7Zvl87h1kmc1ZB1VSRJcpUfoUrGQp4Fkoxm5kZ+Ms+aW+eA==}
+    engines: {node: '>= 20.19.0'}
+
   '@protobufjs/aspromise@1.1.2':
     resolution: {integrity: sha512-j+gKExEuLmKwvz3OgROXtrJ2UG2x8Ch2YZUxahh+s1F2HZ+wAceUNLkvy6zKCPVRkU++ZWQrdxsUeQXmcg4uoQ==}
 
@@ -482,6 +490,38 @@ packages:
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
+
+  '@supabase/auth-js@2.112.4':
+    resolution: {integrity: sha512-z8DesgwLzKM5PiT0yNmJU8VJyh1zAhYi+20Z7drdJQLXg/wWW4yGt/un+He5ERYUo94Vz66t5aeyr1DIDemI5A==}
+    engines: {node: '>=22.0.0'}
+
+  '@supabase/functions-js@2.112.4':
+    resolution: {integrity: sha512-DQ0aVH8wSQAccVqNoEkec62qCu2QRNyoGN53RqsVZ1k6F1zq4/v8scrlR6LNT2RJmT97apiTmORijPVhErCS2g==}
+    engines: {node: '>=22.0.0'}
+
+  '@supabase/phoenix@0.4.5':
+    resolution: {integrity: sha512-aAn9H9ovVyeApKy11OWOrrOGq8DV68yWeH4ud2lN9fzn4aO8Zb5GLL9m1pUg9nLqIcT+ZDfAcsZe0E/nqdv2lw==}
+
+  '@supabase/postgrest-js@2.112.4':
+    resolution: {integrity: sha512-uaubtPSeg2TR4wrtfQoQWgkTAe+a0qWX2KhmwvTfNl5mGN9+U7owiJt6abk3o/V6O899PSRD1yzxs5RlF4xTug==}
+    engines: {node: '>=22.0.0'}
+
+  '@supabase/realtime-js@2.112.4':
+    resolution: {integrity: sha512-vZ+j079SKrM0Xiq7MJCvQKLDpaH2kfKfLY68xuQE1sqsCsMmx1CyrDBJHsxZ3cX01VOs5SI9igmoZAF3BmdZxw==}
+    engines: {node: '>=22.0.0'}
+
+  '@supabase/storage-js@2.112.4':
+    resolution: {integrity: sha512-lQ0JemuTlMIXVKgSci1qez8yPnM5hyDngeAfEBjZS2Om4D+Cus0EE5BE6glFobrxdyii1OF4UzWfF0zcQgDq5A==}
+    engines: {node: '>=22.0.0'}
+
+  '@supabase/supabase-js@2.112.4':
+    resolution: {integrity: sha512-UiCX1udlFY1fQQrO7Z3GU7obQsju0w5Vk9mOOwalfo/+Gy+tahWVenSSuu5E/GTy/q//HxvGv2IrCdW66/61kw==}
+    engines: {node: '>=22.0.0'}
+    peerDependencies:
+      '@opentelemetry/api': '>=1.0.0'
+    peerDependenciesMeta:
+      '@opentelemetry/api':
+        optional: true
 
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
@@ -583,6 +623,10 @@ packages:
   https-proxy-agent@7.0.6:
     resolution: {integrity: sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==}
     engines: {node: '>= 14'}
+
+  iceberg-js@0.8.1:
+    resolution: {integrity: sha512-1dhVQZXhcHje7798IVM+xoo/1ZdVfzOMIc8/rgVSijRK38EDqOJoGula9N/8ZI5RD8QTxNQtK/Gozpr+qUqRRA==}
+    engines: {node: '>=20.0.0'}
 
   is-network-error@1.3.2:
     resolution: {integrity: sha512-PhBY86zaxNZUuWP6h13Vu5oFe0XY6/UlKzQnYFELzGVHygP3MxmvTfYSG7GN3aIab/iWudSMgjSnG9Dq+nHrgA==}
@@ -720,6 +764,9 @@ packages:
     resolution: {integrity: sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==}
     engines: {node: '>=8'}
 
+  tslib@2.8.1:
+    resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
+
   tsx@4.23.12:
     resolution: {integrity: sha512-FDf4L4sYzKtzWYhU/Xm0AQFdTjdIxNo9ElTf2mxXM6k8YMHXzYUe4yODVaXP4V9uMFbVg8c0qyBccK2OOxb45Q==}
     engines: {node: '>=18.0.0'}
@@ -759,45 +806,52 @@ packages:
 
 snapshots:
 
-  '@aegisora/audit@0.1.2':
+  '@aegisora/audit@5.0.0':
     dependencies:
-      '@aegisora/core': 0.1.2
+      '@aegisora/core': 5.0.0
 
-  '@aegisora/core@0.1.2': {}
+  '@aegisora/core@5.0.0': {}
 
-  '@aegisora/observability@0.1.2':
+  '@aegisora/observability@5.0.0':
     dependencies:
-      '@aegisora/core': 0.1.2
+      '@aegisora/core': 5.0.0
 
-  '@aegisora/plugins@0.1.2':
+  '@aegisora/plugins@5.0.0':
     dependencies:
-      '@aegisora/core': 0.1.2
-      '@aegisora/policy-engine': 0.1.2
-      '@aegisora/security-engine': 0.1.2
+      '@aegisora/core': 5.0.0
+      '@aegisora/policy-engine': 5.0.0
+      '@aegisora/security-engine': 5.0.0
 
-  '@aegisora/policy-engine@0.1.2':
+  '@aegisora/policy-engine@5.0.0':
     dependencies:
-      '@aegisora/core': 0.1.2
+      '@aegisora/core': 5.0.0
 
-  '@aegisora/runtime@0.1.2':
+  '@aegisora/runtime@5.0.0':
     dependencies:
-      '@aegisora/core': 0.1.2
-      '@aegisora/observability': 0.1.2
-      '@aegisora/plugins': 0.1.2
-      '@aegisora/policy-engine': 0.1.2
-      '@aegisora/security-engine': 0.1.2
+      '@aegisora/audit': 5.0.0
+      '@aegisora/core': 5.0.0
+      '@aegisora/observability': 5.0.0
+      '@aegisora/plugins': 5.0.0
+      '@aegisora/policy-engine': 5.0.0
+      '@aegisora/security-engine': 5.0.0
+      '@noble/curves': 2.4.0
+      '@supabase/supabase-js': 2.112.4
+    transitivePeerDependencies:
+      - '@opentelemetry/api'
 
-  '@aegisora/sdk@0.1.2':
+  '@aegisora/sdk@5.0.0':
     dependencies:
-      '@aegisora/audit': 0.1.2
-      '@aegisora/core': 0.1.2
-      '@aegisora/policy-engine': 0.1.2
-      '@aegisora/runtime': 0.1.2
-      '@aegisora/security-engine': 0.1.2
+      '@aegisora/audit': 5.0.0
+      '@aegisora/core': 5.0.0
+      '@aegisora/policy-engine': 5.0.0
+      '@aegisora/runtime': 5.0.0
+      '@aegisora/security-engine': 5.0.0
+    transitivePeerDependencies:
+      - '@opentelemetry/api'
 
-  '@aegisora/security-engine@0.1.2':
+  '@aegisora/security-engine@5.0.0':
     dependencies:
-      '@aegisora/core': 0.1.2
+      '@aegisora/core': 5.0.0
 
   '@anthropic-ai/sdk@0.60.0': {}
 
@@ -955,6 +1009,12 @@ snapshots:
       '@modelcontextprotocol/core': 2.0.0
       zod: 4.4.3
 
+  '@noble/curves@2.4.0':
+    dependencies:
+      '@noble/hashes': 2.4.0
+
+  '@noble/hashes@2.4.0': {}
+
   '@protobufjs/aspromise@1.1.2': {}
 
   '@protobufjs/base64@1.1.2': {}
@@ -976,6 +1036,38 @@ snapshots:
   '@protobufjs/utf8@1.1.2': {}
 
   '@standard-schema/spec@1.1.0': {}
+
+  '@supabase/auth-js@2.112.4':
+    dependencies:
+      tslib: 2.8.1
+
+  '@supabase/functions-js@2.112.4':
+    dependencies:
+      tslib: 2.8.1
+
+  '@supabase/phoenix@0.4.5': {}
+
+  '@supabase/postgrest-js@2.112.4':
+    dependencies:
+      tslib: 2.8.1
+
+  '@supabase/realtime-js@2.112.4':
+    dependencies:
+      '@supabase/phoenix': 0.4.5
+      tslib: 2.8.1
+
+  '@supabase/storage-js@2.112.4':
+    dependencies:
+      iceberg-js: 0.8.1
+      tslib: 2.8.1
+
+  '@supabase/supabase-js@2.112.4':
+    dependencies:
+      '@supabase/auth-js': 2.112.4
+      '@supabase/functions-js': 2.112.4
+      '@supabase/postgrest-js': 2.112.4
+      '@supabase/realtime-js': 2.112.4
+      '@supabase/storage-js': 2.112.4
 
   '@types/json-schema@7.0.15': {}
 
@@ -1100,6 +1192,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  iceberg-js@0.8.1: {}
+
   is-network-error@1.3.2: {}
 
   isexe@2.0.0: {}
@@ -1205,6 +1299,8 @@ snapshots:
       shebang-regex: 3.0.0
 
   shebang-regex@3.0.0: {}
+
+  tslib@2.8.1: {}
 
   tsx@4.23.12:
     dependencies:

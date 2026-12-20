@@ -48,8 +48,10 @@ export class OpenAIIntegration extends BaseIntegration {
     const baseURL = this.baseURL;
     const live = this.live;
 
-    const protectedExecution = Aegisora.protect({
-      async run(input: string) {
+    return this.executeProtected(
+      (agent) => Aegisora.protect(agent),
+      request.input,
+      async (input: string) => {
         if(!live){
           return "Deterministic OpenAI adapter execution: " + input;
         }
@@ -70,21 +72,12 @@ export class OpenAIIntegration extends BaseIntegration {
 
         return response.output_text;
       },
-    });
-
-    const execution = await protectedExecution.run({
-      input: request.input,
-    });
-
-    return {
-      decision: "ALLOW",
-      output: execution.output,
-      metadata: {
+      {
         provider: "openai",
         model,
         mode: live ? "live" : "deterministic",
-      },
-    };
+      }
+    );
   }
 }
 

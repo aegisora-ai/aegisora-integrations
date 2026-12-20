@@ -43,8 +43,10 @@ export class LangGraphIntegration extends BaseIntegration {
     const graph = this.graph;
     const inputFactory = this.inputFactory;
 
-    const protectedExecution = Aegisora.protect({
-      async run(input: string) {
+    return this.executeProtected(
+      (agent) => Aegisora.protect(agent),
+      request.input,
+      async (input: string) => {
         const graphInput = inputFactory(input);
         const result = await graph.invoke(graphInput);
 
@@ -52,22 +54,13 @@ export class LangGraphIntegration extends BaseIntegration {
           return result;
         }
 
-        return JSON.stringify(result);
+        return JSON.stringify(result) ?? "";
       },
-    });
-
-    const execution = await protectedExecution.run({
-      input: request.input,
-    });
-
-    return {
-      decision: "ALLOW",
-      output: execution.output,
-      metadata: {
+      {
         provider: "langgraph",
         adapter: "langgraph-graph",
-      },
-    };
+      }
+    );
   }
 }
 

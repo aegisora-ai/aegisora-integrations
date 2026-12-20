@@ -74,8 +74,10 @@ export class MCPIntegration extends BaseIntegration {
       };
     }
 
-    const protectedExecution = Aegisora.protect({
-      async run(input: string) {
+    return this.executeProtected(
+      (agent) => Aegisora.protect(agent),
+      request.input,
+      async (input: string) => {
         const result = await client.callTool({
           name: toolName,
           arguments: argumentsFactory(input),
@@ -99,21 +101,12 @@ export class MCPIntegration extends BaseIntegration {
 
         return output;
       },
-    });
-
-    const execution = await protectedExecution.run({
-      input: request.input,
-    });
-
-    return {
-      decision: "ALLOW",
-      output: execution.output,
-      metadata: {
+      {
         provider: "mcp",
         adapter: "mcp-tool",
         tool: toolName,
-      },
-    };
+      }
+    );
   }
 }
 
