@@ -44,8 +44,10 @@ export class GoogleIntegration extends BaseIntegration {
     const model = this.model;
     const live = this.live;
 
-    const protectedExecution = Aegisora.protect({
-      async run(input: string) {
+    return this.executeProtected(
+      (agent) => Aegisora.protect(agent),
+      request.input,
+      async (input: string) => {
         if(!live){
           return "Deterministic Google adapter execution: " + input;
         }
@@ -69,21 +71,12 @@ export class GoogleIntegration extends BaseIntegration {
 
         return response.text;
       },
-    });
-
-    const execution = await protectedExecution.run({
-      input: request.input,
-    });
-
-    return {
-      decision: "ALLOW",
-      output: execution.output,
-      metadata: {
+      {
         provider: "google",
         model,
         mode: live ? "live" : "deterministic",
-      },
-    };
+      }
+    );
   }
 }
 

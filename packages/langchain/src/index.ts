@@ -48,29 +48,22 @@ export class LangChainIntegration extends BaseIntegration {
           return result;
         }
 
-        return JSON.stringify(result);
+        return JSON.stringify(result) ?? "";
       }
     );
 
-    const protectedExecution = Aegisora.protect({
-      async run(input: string) {
+    return this.executeProtected(
+      (agent) => Aegisora.protect(agent),
+      request.input,
+      async (input: string) => {
         const result = await governedRunnable.invoke(input);
         return result;
       },
-    });
-
-    const execution = await protectedExecution.run({
-      input: request.input,
-    });
-
-    return {
-      decision: "ALLOW",
-      output: execution.output,
-      metadata: {
+      {
         provider: "langchain",
         adapter: "langchain-runnable",
-      },
-    };
+      }
+    );
   }
 }
 

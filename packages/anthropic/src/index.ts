@@ -48,8 +48,10 @@ export class AnthropicIntegration extends BaseIntegration {
     const maxTokens = this.maxTokens;
     const live = this.live;
 
-    const protectedExecution = Aegisora.protect({
-      async run(input: string) {
+    return this.executeProtected(
+      (agent) => Aegisora.protect(agent),
+      request.input,
+      async (input: string) => {
         if(!live){
           return "Deterministic Anthropic adapter execution: " + input;
         }
@@ -81,21 +83,12 @@ export class AnthropicIntegration extends BaseIntegration {
 
         return text.text;
       },
-    });
-
-    const execution = await protectedExecution.run({
-      input: request.input,
-    });
-
-    return {
-      decision: "ALLOW",
-      output: execution.output,
-      metadata: {
+      {
         provider: "anthropic",
         model,
         mode: live ? "live" : "deterministic",
-      },
-    };
+      }
+    );
   }
 }
 

@@ -48,8 +48,10 @@ export class QwenIntegration extends BaseIntegration {
     const model = this.model;
     const live = this.live;
 
-    const protectedExecution = Aegisora.protect({
-      async run(input: string) {
+    return this.executeProtected(
+      (agent) => Aegisora.protect(agent),
+      request.input,
+      async (input: string) => {
         if(!live){
           return "Deterministic Qwen adapter execution: " + input;
         }
@@ -85,22 +87,13 @@ export class QwenIntegration extends BaseIntegration {
 
         return output;
       },
-    });
-
-    const execution = await protectedExecution.run({
-      input: request.input,
-    });
-
-    return {
-      decision: "ALLOW",
-      output: execution.output,
-      metadata: {
+      {
         provider: "qwen",
         model,
         mode: live ? "live" : "deterministic",
         baseURL: live ? baseURL : undefined,
-      },
-    };
+      }
+    );
   }
 }
 
